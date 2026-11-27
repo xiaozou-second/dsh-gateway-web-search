@@ -1,0 +1,48 @@
+{
+  "name": "@xiaozou-wine/dsh-gateway-web-search",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "Web search that follows each conversation's own model route, key, headers, and reasoning effort, with a DeepSeek official-channel path that keeps the conversation model, plus keyless Bing fallbacks.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "web-search",
+    "gateway"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaozou-second/dsh-gateway-web-search.git"
+  },
+  "homepage": "https://github.com/xiaozou-second/dsh-gateway-web-search#readme",
+  "bugs": {
+    "url": "https://github.com/xiaozou-second/dsh-gateway-web-search/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "test"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}

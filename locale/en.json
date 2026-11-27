@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gateway web search",
+    "description": "Searches with the model selected in each conversation: the route's own provider, model, key, headers, and reasoning effort drive hosted web search. Official DeepSeek handling follows the conversation route, never a signed-in account alone; DeepSeek account/key sessions use the conversation's DeepSeek model on the official search channel. Falls back to a model-written answer over keyless Bing results, then keyless Bing."
+  }
+}
